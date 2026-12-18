@@ -1,0 +1,8 @@
+{
+  "name": "RVMK Event Management — Editable Portfolio",
+  "description": "Interactive visual editor and portfolio builder for RVMK Event Management wedding stages, reception décor, and floral styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
